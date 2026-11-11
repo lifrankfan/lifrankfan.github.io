@@ -1,0 +1,133 @@
+% Tailored for Google software engineering / ML systems internship consideration.
+% Education reflects current M.S. enrollment, not planned future Ph.D. study.
+% Current research began August 2026; world models remain an interest.
+\documentclass[letterpaper,10pt]{article}
+\usepackage[left=0.55in,right=0.55in,top=0.55in,bottom=0.45in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage{lmodern}
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\else
+  \usepackage{fontspec}
+  \setmainfont{lmroman10-regular.otf}[
+    BoldFont=lmroman10-bold.otf,
+    ItalicFont=lmroman10-italic.otf,
+    BoldItalicFont=lmroman10-bolditalic.otf,
+    SmallCapsFont=lmromancaps10-regular.otf,
+    Ligatures={TeX,NoCommon},
+    RawFeature={-kern}
+  ]
+\fi
+\hypersetup{pdftitle={Frank Li Fan - Resume},pdfauthor={Frank Li Fan}}
+\pagestyle{empty}
+\raggedright
+\raggedbottom
+\linespread{1.04}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+\titleformat{\section}{\large\scshape\raggedright}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+\setlist[itemize]{leftmargin=0.15in,topsep=2pt,itemsep=1.5pt,parsep=0pt,partopsep=0pt}
+% The optional indentation applies only to the degree or role line.
+\newcommand{\entry}[5][0pt]{%
+  \begin{tabularx}{\linewidth}{@{}Xr@{}}
+    \textbf{#2} & #3 \\
+    \hspace*{#1}\textit{#4} & \textit{#5}
+  \end{tabularx}\vspace{-4pt}}
+\newcommand{\educationdetail}[1]{%
+  {\leftskip=0.15in\small #1\par}}
+\newcommand{\project}[2]{%
+  \begin{tabularx}{\linewidth}{@{}Xr@{}}
+    \textbf{#1} & #2
+  \end{tabularx}\vspace{-5pt}}
+\newcommand{\gap}[1][4pt]{\vspace{#1}}
+\begin{document}
+
+\begin{center}
+  {\LARGE\textbf{Frank Li Fan}}\\[3pt]
+  \small
+  \href{tel:+14698550299}{+1 (469) 855-0299}
+  \enspace$|$\enspace\href{mailto:lifrankfan@gmail.com}{lifrankfan@gmail.com}
+  \enspace$|$\enspace\href{https://lifrankfan.github.io/}{lifrankfan.github.io}
+  \enspace$|$\enspace\href{https://www.linkedin.com/in/lifrankfan/}{linkedin.com/in/lifrankfan}
+  \enspace$|$\enspace\href{https://github.com/lifrankfan}{github.com/lifrankfan}
+\end{center}
+\vspace{-10pt}
+
+\section{Education}
+\entry[0.15in]{University of Illinois Urbana-Champaign}{Urbana, IL}
+  {M.S. in Electrical and Computer Engineering}{Expected May 2028}\par\vspace{3pt}
+\educationdetail{\textbf{Advisor:} Jian Huang; \textbf{Research interests:} TPU architecture, performance modeling, world models}
+\educationdetail{Coursework: Computer System Analysis, Hardware and Software for AI, Simulation and Modeling}
+\gap[6pt]
+\entry[0.15in]{University of Illinois Urbana-Champaign}{Urbana, IL}
+  {B.S. in Computer Engineering with Honors}{May 2026}\par\vspace{3pt}
+\educationdetail{Coursework: SoC Design (Graduate Level), Computer Architecture, FPGA Design, RTOS/OS, Parallel Programming}
+
+\section{Experience}
+\entry{Systems Platform and Intelligence Lab (SystemX)}{Urbana, IL}
+  {Graduate Researcher (TPU Performance Modeling); Advisor: Jian Huang}{Aug 2026 -- Present}
+\begin{itemize}\small
+  \item Developing an analytical performance model for Google TPUs to estimate execution latency, memory bandwidth utilization, and compute efficiency, targeting custom Pallas kernels and ordinary JAX and TorchTPU operations.
+\end{itemize}
+\gap
+\entry{Skyworks Solutions}{Nashua, NH}
+  {Silicon R\&D Intern}{May 2026 -- Aug 2026}
+\begin{itemize}\small
+  \item Architected and prototyped an RTL digital calibration subsystem for a high-precision IC, reducing worst-case phase error by 83\% across modeled operating variation.
+  \item Developed a cycle-level behavioral reference model and automated UVM/UVMF verification environment to check functional correctness and performance in simulation.
+\end{itemize}
+\gap
+\entry{Rivian}{Urbana, IL}
+  {SoC Intern}{Jan 2025 -- May 2026}
+\begin{itemize}\small
+  \item Brought up the System Control Processor on RAP1 silicon for the Rivian Safety Island; ported and optimized Zephyr RTOS, developed device drivers, and verified boot.
+  \item Automated provisioning across OSPI, UFS, firmware images, and Linux, and built the accompanying CI/CD pipeline.
+\end{itemize}
+\gap
+\entry{FAST Lab, Coordinated Science Lab}{Urbana, IL}
+  {Research Assistant (Vector Database Acceleration); Advisor: Nam Sung Kim}{May 2025 -- May 2026}
+\begin{itemize}\small
+  \item Designed a pipelined ZFP floating-point decompressor in SystemVerilog on an Intel Agilex 7 FPGA for vector search; achieved an~8.2$\times$ decompression cycle-count speedup over a CPU baseline.
+  \item Integrated the decoder as a CXL Type 2 device using CXL.cache for coherent host-memory reads, CXL.mem for device-memory output, and CXL.io for control.
+\end{itemize}
+\gap
+\entry{FAST Lab, Coordinated Science Lab}{Urbana, IL}
+  {Research Assistant (DPU Compression)}{Feb 2024 -- Aug 2024}
+\begin{itemize}\small
+  \item Optimized a DOCA compression pipeline on NVIDIA BlueField-3 DPUs, reducing execution time by 50\% in tested DNN workloads.
+\end{itemize}
+\gap
+\entry{IMPACT Research Group}{Urbana, IL}
+  {Research Assistant (GPU Kernels); Advisor: Wen-mei Hwu}{Sep 2022 -- Sep 2023}
+\begin{itemize}\small
+  \item Developed CUDA kernels for sparse matrix multiplication (SpGEMM) in graph neural network workloads, achieving up to 200$\times$ speedup over naive CPU implementations.
+\end{itemize}
+
+\section{Selected Projects}
+\project{Systolic Accelerator for Genomic Profile-HMM Search}{May 2026}
+\begin{itemize}\small
+  \item Designed a profile-stationary systolic array for the HMMER3 Plan7 Viterbi filter on Xilinx Artix-7, with multi-pass profile folding and cross-pass state buffering for profiles longer than the array.
+  \item Projected 4.2$\times$ end-to-end pipeline speedup when composed with the HAVAC SSV accelerator.
+\end{itemize}
+\gap
+\project{SOPERR: Out-of-Order RISC-V Processor}{Apr 2025}
+\begin{itemize}\small
+  \item Designed a two-way superscalar processor with Tomasulo scheduling, register renaming, a reorder buffer, split load/store queues, and gshare branch prediction; placed top 10 of 40 teams in the 2025 Optiver Computer Organization \& Design Competition.
+\end{itemize}
+
+\section{Technical Skills}
+{\small
+\textbf{Languages:} Python, C++, C, CUDA, SystemVerilog, Assembly (RISC-V, ARM)\\
+\textbf{ML Frameworks and Compilers:} JAX, Pallas/Mosaic, TorchTPU, Compiler IR Analysis\\
+\textbf{Architecture and Performance:} Tensor Processing Unit (TPU) Architecture, Graphics Processing Unit (GPU) Architecture, Microarchitecture, Performance Modeling, Workload Profiling, Cycle-Level Modeling, Hardware-Software Co-design\\
+\textbf{Systems and Development:} Linux, Git, CI/CD, Zephyr RTOS, Device Drivers, Numerical Validation\\
+\textbf{Hardware:} Register-Transfer Level (RTL) Design, FPGA Design, SoC Design, Design Verification (DV), CXL
+}
+\end{document}
