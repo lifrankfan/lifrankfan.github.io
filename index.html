@@ -204,9 +204,11 @@
   .skills dt { font-weight: 600; font-size: 15px; }
   .skills dt { color: oklch(var(--c-l) var(--c-c) var(--h)); }
   .skills dt:nth-of-type(1) { --h: 255; }
-  .skills dt:nth-of-type(2) { color: var(--lang); }
-  .skills dt:nth-of-type(3) { --h: 35; }
-  .skills dt:nth-of-type(4) { --h: 240; }
+  .skills dt:nth-of-type(2) { --h: 320; }
+  .skills dt:nth-of-type(3) { --h: 155; }
+  .skills dt:nth-of-type(4) { --h: 195; }
+  .skills dt:nth-of-type(5) { --h: 45; }
+  .skills dt:nth-of-type(6) { --h: 205; }
   .skills dd { margin: 0; color: var(--muted); font-size: 15px; }
   @media (max-width: 560px) { .skills dl { grid-template-columns: 1fr; gap: 2px; } .skills dd { margin-bottom: 10px; } }
 
@@ -242,20 +244,20 @@
         </div>
         <div class="bio">
           <p>I'm a computer architect working on <strong>accelerator
-              architecture</strong>, <strong>simulation and performance
+              architecture</strong>, <strong>ML Compilers</strong>, <strong> performance
               modeling</strong>, and <strong>hardware-software
               co-design</strong>. At UIUC, I am pursuing an M.S. in Electrical and Computer
-            Engineering with Prof. Jian Huang. My current research focuses on
-            Google Tensor Processing Unit (TPU) architecture and analytical
-            performance modeling. I plan to continue to a Ph.D.; my broader
+            Engineering with Prof. Jian Huang. My current research focuses on <strong>
+
+              Google Tensor Processing Unit (TPU) architecture and analytical performance modeling. 
+            </strong>
+            I plan to continue to a Ph.D.; my broader
             interests include world models and hardware for physical AI.</p>
           <p>My experience spans SoC systems at Rivian, behavioral modeling of digital systems at
             Skyworks, GPU performance research, and FPGA and DPU acceleration
-            for vector search and compression. I enjoy moving between
-            architectural ideas, software implementation, and hardware
-            design to understand where performance comes from.</p>
+            for vector search and compression.</p>
           <p class="open">Open to research and engineering opportunities in
-            computer architecture, accelerator systems, systems software,
+            computer architecture, ML compilers, accelerator systems, systems software,
             and performance modeling.</p>
         </div>
         <div class="links">
@@ -276,13 +278,13 @@
       <section id="research">
         <h2>Interests</h2>
         <ul class="interests">
-          <li class="accelerator">Accelerator Architecture</li>
           <li class="tpu">TPU Architecture</li>
-          <li class="gpu">GPU Architecture</li>
-          <li class="microarchitecture">Microarchitecture</li>
-          <li class="codesign">Hardware-Software Co-design</li>
-          <li class="ml-systems">ML Systems</li>
           <li class="modeling">Simulation &amp; Performance Modeling</li>
+          <li class="compilers">ML Compilers</li>
+          <li class="ml-systems">ML Systems</li>
+          <li class="gpu">GPU Architecture</li>
+          <li class="codesign">Hardware-Software Co-design</li>
+          <li class="accelerator">Accelerator Architecture</li>
           <li class="world-models">World Models</li>
         </ul>
       </section>
@@ -490,20 +492,21 @@
       <section id="skills" class="skills">
         <h2>Skills</h2>
         <dl>
-          <dt>Architecture</dt>
-          <dd>Cycle-level performance &amp; behavioral modeling, RTL design,
-            design verification, FPGA and SoC design, systolic arrays,
-            out-of-order / superscalar microarchitecture, logic synthesis,
-            static timing analysis</dd>
+          <dt>Architecture &amp; Modeling</dt>
+          <dd>Performance modeling, behavioral modeling, systolic arrays,
+            out-of-order / superscalar microarchitecture</dd>
+          <dt>Hardware Design &amp; Verification</dt>
+          <dd>RTL design, design verification, FPGA and SoC design, UVM,
+            logic synthesis, static timing analysis</dd>
           <dt>Languages</dt>
           <dd>SystemVerilog, C, C++, Python, CUDA, RISC-V and ARM assembly</dd>
-          <dt>Systems &amp; ML Tools</dt>
-          <dd>JAX, Pallas/Mosaic, TorchTPU (torch.tpu), compiler IR analysis,
-            Linux, Git, CI/CD, Zephyr RTOS, device drivers, workload
-            profiling</dd>
-          <dt>Hardware Tools</dt>
-          <dd>UVM, VCS, Verdi, Vivado, Vitis, Quartus, ModelSim / QuestaSim,
-            CXL, AXI, SPI, UART</dd>
+          <dt>ML Compiler</dt>
+          <dd>JAX / Pallas, StableHLO, Mosaic, MLIR, OpenXLA / XLA</dd>
+          <dt>Tools &amp; Profiling</dt>
+          <dd>VCS, Verdi, Vivado, Vitis, Quartus, ModelSim / QuestaSim,
+            XProf, Git, Linux</dd>
+          <dt>Protocols</dt>
+          <dd>CXL, AXI, SPI, UART</dd>
         </dl>
       </section>
 
