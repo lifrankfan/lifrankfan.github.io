@@ -57,74 +57,107 @@
 \end{center}
 \vspace{-10pt}
 
-\section{Education}
-\entry[0.15in]{University of Illinois Urbana-Champaign}{Urbana, IL}
-  {M.S. in Electrical and Computer Engineering}{Expected May 2028}\par\vspace{3pt}
-\educationdetail{\textbf{Advisor:} Jian Huang; \textbf{Research interests:} TPU architecture, performance modeling, world models}
-\educationdetail{Coursework: Computer System Analysis, Hardware and Software for AI, Simulation and Modeling}
-\gap[6pt]
-\entry[0.15in]{University of Illinois Urbana-Champaign}{Urbana, IL}
-  {B.S. in Computer Engineering with Honors}{May 2026}\par\vspace{3pt}
-\educationdetail{Coursework: SoC Design (Graduate Level), Computer Architecture, FPGA Design, RTOS/OS, Parallel Programming}
+% Change \siliconfalse to \silicontrue for the RTL and verification version.
+\newif\ifsilicon
+\siliconfalse
 
-\section{Experience}
-\entry{Systems Platform and Intelligence Lab (SystemX)}{Urbana, IL}
-  {Graduate Researcher (TPU Performance Modeling); Advisor: Jian Huang}{Aug 2026 -- Present}
-\begin{itemize}\small
-  \item Developing an analytical performance model for Google TPUs to estimate execution latency, memory bandwidth utilization, and compute efficiency, targeting custom Pallas kernels and ordinary JAX and TorchTPU operations.
-\end{itemize}
-\gap
+\section{Education}
+\entry{University of Illinois Urbana-Champaign}{Urbana, IL}
+  {M.S. in Electrical and Computer Engineering}{Expected May 2028}\par\vspace{4pt}
+\educationdetail{Advisor: Prof. Jian Huang \enspace$|$\enspace Research: TPU architecture and performance modeling}
+\gap[4pt]
+\entry{University of Illinois Urbana-Champaign}{Urbana, IL}
+  {B.S. in Computer Engineering with Honors}{May 2026}\par\vspace{4pt}
+\educationdetail{Selected coursework: Computer Architecture, SoC Design, FPGA Design, Parallel Programming, Operating Systems}
+
+\newcommand{\systemx}{
+\entry{Systems Platform and Intelligence Lab (SystemX), UIUC}{Urbana, IL}
+  {Graduate Researcher in Accelerator Architecture}{Aug 2026 -- Present}
+\begin{itemize}\fontsize{9.4}{11.2}\selectfont
+  \item Using analytical models to study how data movement and compiler scheduling affect kernel runtime on Google TPUs.
+\end{itemize}}
+\newcommand{\teaching}{
+\entry{University of Illinois Urbana-Champaign}{Urbana, IL}
+  {Teaching Assistant, ECE 385 -- Digital Systems}{Sep 2026 -- Present}
+\begin{itemize}\fontsize{9.4}{11.2}\selectfont
+  \item Write quiz questions and evaluate digital design demonstrations for 36 students in 18 two-person teams.
+\end{itemize}}
+\newcommand{\skyworks}{
 \entry{Skyworks Solutions}{Nashua, NH}
   {Silicon R\&D Intern}{May 2026 -- Aug 2026}
-\begin{itemize}\small
-  \item Architected and prototyped an RTL digital calibration subsystem for a high-precision IC, reducing worst-case phase error by 83\% across modeled operating variation.
-  \item Developed a cycle-level behavioral reference model and automated UVM/UVMF verification environment to check functional correctness and performance in simulation.
-\end{itemize}
-\gap
+\begin{itemize}\fontsize{9.4}{11.2}\selectfont
+  \item Migrated a legacy verification environment to UVM. Built a UVMF tool that generates testbench infrastructure from a SystemVerilog module so engineers can focus on writing tests.
+  \item Evaluated fractional spur cancellation in phase-locked loops using SystemVerilog testbenches and behavioral simulations in MATLAB and Python.
+\end{itemize}}
+\newcommand{\rivian}{
 \entry{Rivian}{Urbana, IL}
   {SoC Intern}{Jan 2025 -- May 2026}
-\begin{itemize}\small
-  \item Brought up the System Control Processor on RAP1 silicon for the Rivian Safety Island; ported and optimized Zephyr RTOS, developed device drivers, and verified boot.
-  \item Automated provisioning across OSPI, UFS, firmware images, and Linux, and built the accompanying CI/CD pipeline.
-\end{itemize}
-\gap
-\entry{FAST Lab, Coordinated Science Lab}{Urbana, IL}
-  {Research Assistant (Vector Database Acceleration); Advisor: Nam Sung Kim}{May 2025 -- May 2026}
-\begin{itemize}\small
-  \item Designed a pipelined ZFP floating-point decompressor in SystemVerilog on an Intel Agilex 7 FPGA for vector search; achieved an~8.2$\times$ decompression cycle-count speedup over a CPU baseline.
-  \item Integrated the decoder as a CXL Type 2 device using CXL.cache for coherent host-memory reads, CXL.mem for device-memory output, and CXL.io for control.
-\end{itemize}
-\gap
-\entry{FAST Lab, Coordinated Science Lab}{Urbana, IL}
-  {Research Assistant (DPU Compression)}{Feb 2024 -- Aug 2024}
-\begin{itemize}\small
-  \item Optimized a DOCA compression pipeline on NVIDIA BlueField-3 DPUs, reducing execution time by 50\% in tested DNN workloads.
-\end{itemize}
-\gap
-\entry{IMPACT Research Group}{Urbana, IL}
-  {Research Assistant (GPU Kernels); Advisor: Wen-mei Hwu}{Sep 2022 -- Sep 2023}
-\begin{itemize}\small
-  \item Developed CUDA kernels for sparse matrix multiplication (SpGEMM) in graph neural network workloads, achieving up to 200$\times$ speedup over naive CPU implementations.
-\end{itemize}
+\begin{itemize}\fontsize{9.4}{11.2}\selectfont
+  \item Ported Zephyr RTOS to the RAP1 System Control Processor and verified boot on silicon. Debugged timer initialization and interrupt handling with GDB.
+  \item Automated firmware and Linux image provisioning across OSPI and UFS and built the supporting CI/CD pipeline.
+\end{itemize}}
+\newcommand{\fastlab}{
+\entry{FAST Lab, Coordinated Science Laboratory, UIUC}{Urbana, IL}
+  {Undergraduate Researcher, FPGA and DPU Acceleration}{May 2025 -- May 2026 \enspace$|$\enspace Feb -- Aug 2024}
+\begin{itemize}\fontsize{9.4}{11.2}\selectfont
+  \item Senior thesis: Designed a pipelined ZFP decompressor in SystemVerilog for vector search. Implemented the accelerator on an Intel Agilex 7 FPGA within an existing CXL platform.
+  \item Optimized DOCA compression on NVIDIA BlueField-3 DPUs, cutting runtime by 50\% on tested DNN workloads.
+\end{itemize}}
+\newcommand{\impact}{
+\entry{IMPACT Research Group, UIUC}{Urbana, IL}
+  {Undergraduate Researcher, GPU Computing}{Sep 2022 -- Sep 2023}
+\begin{itemize}\fontsize{9.4}{11.2}\selectfont
+  \item Studied how sparse data formats affect CUDA kernels for matrix multiplication (SpGEMM) in graph neural networks.
+\end{itemize}}
+\newcommand{\processor}{
+\project{SOPERR \enspace$|$\enspace Out-of-Order RISC-V Processor}{Apr 2025}
+\begin{itemize}\fontsize{9.4}{11.2}\selectfont
+  \item Implemented front-end RTL in SystemVerilog as part of a three-person team building a two-way superscalar processor. The design used gshare branch prediction, Tomasulo scheduling, a reorder buffer and split load/store queues.
+  \item Placed in the top 10 of 40 teams in the 2025 Optiver Computer Organization \& Design Competition.
+\end{itemize}}
+\newcommand{\systolic}{
+\project{FPGA Systolic Array for Profile-HMM Search}{May 2026}
+\begin{itemize}\fontsize{9.4}{11.2}\selectfont
+  \item Co-designed a multi-pass algorithm for a Xilinx Artix-7 systolic array. Used a carry-row buffer to preserve state across passes and process profiles longer than the array.
+\end{itemize}}
 
+\ifsilicon
+\section{Industry Experience}
+\skyworks\gap
+\rivian
 \section{Selected Projects}
-\project{Systolic Accelerator for Genomic Profile-HMM Search}{May 2026}
-\begin{itemize}\small
-  \item Designed a profile-stationary systolic array for the HMMER3 Plan7 Viterbi filter on Xilinx Artix-7, with multi-pass profile folding and cross-pass state buffering for profiles longer than the array.
-  \item Projected 4.2$\times$ end-to-end pipeline speedup when composed with the HAVAC SSV accelerator.
-\end{itemize}
-\gap
-\project{SOPERR: Out-of-Order RISC-V Processor}{Apr 2025}
-\begin{itemize}\small
-  \item Designed a two-way superscalar processor with Tomasulo scheduling, register renaming, a reorder buffer, split load/store queues, and gshare branch prediction; placed top 10 of 40 teams in the 2025 Optiver Computer Organization \& Design Competition.
-\end{itemize}
+\processor\gap
+\systolic
+\section{Research and Teaching}
+\teaching\gap
+\systemx\gap
+\fastlab\gap
+\impact
+\else
+\section{Research and Teaching}
+\systemx\gap
+\teaching\gap
+\fastlab\gap
+\impact
+\section{Industry Experience}
+\skyworks\gap
+\rivian
+\section{Selected Projects}
+\processor\gap
+\systolic
+\fi
 
 \section{Technical Skills}
 {\small
-\textbf{Languages:} Python, C++, C, CUDA, SystemVerilog, Assembly (RISC-V, ARM)\\
-\textbf{ML Frameworks and Compilers:} JAX, Pallas/Mosaic, TorchTPU, Compiler IR Analysis\\
-\textbf{Architecture and Performance:} Tensor Processing Unit (TPU) Architecture, Graphics Processing Unit (GPU) Architecture, Microarchitecture, Performance Modeling, Workload Profiling, Cycle-Level Modeling, Hardware-Software Co-design\\
-\textbf{Systems and Development:} Linux, Git, CI/CD, Zephyr RTOS, Device Drivers, Numerical Validation\\
-\textbf{Hardware:} Register-Transfer Level (RTL) Design, FPGA Design, SoC Design, Design Verification (DV), CXL
+\ifsilicon
+\textbf{Design and verification:} SystemVerilog, RTL design, UVM/UVMF, assertions, FPGA design, AXI, ready/valid interfaces\\
+\textbf{Architecture:} RISC-V, pipelined and out-of-order processors, systolic arrays, behavioral simulation\\
+\else
+\textbf{Architecture:} RISC-V, out-of-order execution, systolic arrays, behavioral simulation, FPGA acceleration\\
+\textbf{Hardware:} SystemVerilog, RTL design, FPGA design, UVM/UVMF, assertions, AXI, ready/valid interfaces\\
+\fi
+\textbf{Programming:} C, C++, Python, MATLAB, RISC-V assembly\\
+\textbf{Systems:} Zephyr RTOS, SoC bring-up, Linux, GDB, Git, CI/CD\\
+\textbf{Current study:} Compiler IR analysis, with a focus on Pallas lowering
 }
 \end{document}

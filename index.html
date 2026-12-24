@@ -5,11 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Frank Li Fan</title>
     <meta name="description"
-      content="Frank Li Fan: computer architecture researcher and M.S. ECE student at UIUC. Accelerator architecture, performance modeling, systems software, and hardware-software co-design.">
+      content="Frank Li Fan studies Google TPU architecture and performance at UIUC. His interests include ML accelerator architecture, performance modeling, and ML compilers.">
     <meta property="og:type" content="profile">
     <meta property="og:title" content="Frank Li Fan">
     <meta property="og:description"
-      content="Computer architecture, accelerator systems, performance modeling, and hardware-software co-design. M.S. ECE student at UIUC working with Jian Huang.">
+      content="Frank Li Fan studies Google TPU architecture and performance at UIUC. His interests include ML accelerator architecture, performance modeling, and ML compilers.">
     <meta property="og:image"
       content="https://lifrankfan.github.io/headshot.jpg">
     <meta name="twitter:card" content="summary">
@@ -157,30 +157,23 @@
     background: var(--accent);
     background: oklch(var(--c-l) var(--c-c) var(--h));
   }
-  .interests { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; padding: 0; list-style: none; }
-  .interests li {
-    padding: 4px 11px; border-radius: 999px; font-size: 14px;
-    color: var(--accent); background: var(--tag-bg); border: 1px solid var(--rule);
-    color: oklch(var(--c-l) var(--c-c) var(--h));
-    background: linear-gradient(115deg,
-      oklch(var(--c-bg-l) var(--c-bg-c) var(--h)),
-      oklch(calc(var(--c-bg-l) - 2%) calc(var(--c-bg-c) * 1.3) var(--end-h)));
-    border-color: oklch(var(--c-bd-l) var(--c-bd-c) var(--h));
+  .bio p { max-width: none; }
+  #research p { margin: 8px 0; }
+  .entry-head { row-gap: 2px; }
+  @media (max-width: 560px) {
+    .hero-top { flex-direction: row; align-items: center; }
+    .headshot { width: 84px; height: 84px; }
+    h1 { font-size: 30px; }
+    .role { font-size: 14px; }
+    .links { gap: 8px; }
+    .links a { font-size: 13px; padding: 6px 9px; }
+    nav .wrap { padding: 0 12px; }
+    .wrap { padding: 0 17px; }
   }
-  /* Hardware interests progress through cool shades. */
-  .interests .accelerator { --h: 255; --end-h: 275; }
-  .interests .tpu { --h: 235; --end-h: 255; }
-  .interests .gpu { --h: 205; --end-h: 225; }
-  .interests .microarchitecture { --h: 285; --end-h: 265; }
-  /* Co-design bridges the hardware and software palettes. */
-  .interests .codesign { --h: 250; --end-h: 45; }
-  /* Software uses coral and amber; application domains use green. */
-  .interests .ml-systems { --h: 30; --end-h: 50; }
-  .interests .modeling { --h: 65; --end-h: 40; }
-  .interests .world-models { --h: 145; --end-h: 165; }
-
+  @media (max-width: 395px) { nav ul { gap: 10px; } nav ul a { font-size: 12px; } }
+  @media (max-width: 345px) { nav ul li:nth-child(3) { display: none; } }
   .entry { margin: 0 0 26px; }
-  .entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+  .entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 2px 16px; flex-wrap: wrap; }
   .entry h3 { font-size: 16.5px; font-weight: 600; margin: 0; }
   .when {
     color: var(--faint); font-size: 14px; white-space: nowrap; font-variant-numeric: tabular-nums;
@@ -221,7 +214,7 @@
       <div class="wrap">
         <a class="brand" href="#">Frank Li Fan</a>
         <ul>
-          <li class="hide-sm"><a href="#research">Interests</a></li>
+          <li class="hide-sm"><a href="#research">Research</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
           <li class="hide-sm"><a href="#skills">Skills</a></li>
@@ -236,29 +229,15 @@
         <div class="hero-top">
           <div class="headline">
             <h1>Frank Li Fan</h1>
-            <p class="role">Computer Architect<br>M.S. student in ECE, University
-              of Illinois Urbana-Champaign</p>
+            <p class="role">M.S. student in Electrical and Computer Engineering<br>University of Illinois Urbana-Champaign</p>
           </div>
           <img class="headshot" src="headshot.jpg" width="148" height="148"
             alt="Portrait of Frank Li Fan" loading="eager" decoding="async">
         </div>
         <div class="bio">
-          <p>I'm a computer architect working on <strong>accelerator
-              architecture</strong>, <strong>ML Compilers</strong>, <strong> performance
-              modeling</strong>, and <strong>hardware-software
-              co-design</strong>. At UIUC, I am pursuing an M.S. in Electrical and Computer
-            Engineering with Prof. Jian Huang. My current research focuses on <strong>
-
-              Google Tensor Processing Unit (TPU) architecture and analytical performance modeling. 
-            </strong>
-            I plan to continue to a Ph.D.; my broader
-            interests include world models and hardware for physical AI.</p>
-          <p>My experience spans SoC systems at Rivian, behavioral modeling of digital systems at
-            Skyworks, GPU performance research, and FPGA and DPU acceleration
-            for vector search and compression.</p>
-          <p class="open">Open to research and engineering opportunities in
-            computer architecture, ML compilers, accelerator systems, systems software,
-            and performance modeling.</p>
+          <p>I’m a computer architect interested in <strong>ML accelerator architecture</strong>, <strong>performance modeling</strong>, and <strong>ML compilers</strong>. At UIUC, I study Google TPU architecture and performance with Prof. Jian Huang. I plan to pursue a Ph.D.</p>
+          <p>My experience spans SoC systems at Rivian, behavioral modeling and verification at Skyworks, GPU performance research, and FPGA and DPU acceleration for vector search and compression.</p>
+          <p class="open">Open to Summer 2027 internships in ML accelerator architecture, performance modeling, and ML compilers.</p>
         </div>
         <div class="links">
           <a href="mailto:lifrankfan@gmail.com"><svg viewBox="0 0 24 24"><path
@@ -276,17 +255,12 @@
       </header>
 
       <section id="research">
-        <h2>Interests</h2>
-        <ul class="interests">
-          <li class="tpu">TPU Architecture</li>
-          <li class="modeling">Simulation &amp; Performance Modeling</li>
-          <li class="compilers">ML Compilers</li>
-          <li class="ml-systems">ML Systems</li>
-          <li class="gpu">GPU Architecture</li>
-          <li class="codesign">Hardware-Software Co-design</li>
-          <li class="accelerator">Accelerator Architecture</li>
-          <li class="world-models">World Models</li>
-        </ul>
+        <h2>Research</h2>
+        <div class="entry">
+          <h3>Predicting TPU kernel performance</h3>
+          <p>I study how compiler scheduling and data movement affect the runtime of Pallas kernels. I’m learning to read compiler intermediate representations (IR) to understand which costs I can estimate before execution.</p>
+          <p class="sub">My broader interests include hardware-software co-design, world models, and hardware for physical AI.</p>
+        </div>
       </section>
 
       <section id="education">
@@ -323,15 +297,18 @@
           <p class="sub">Graduate Researcher · University of Illinois
             Urbana-Champaign · Advisor: Jian Huang</p>
           <ul>
-            <li>Developing an analytical performance model for Google TPUs to
-              estimate execution latency, memory bandwidth utilization, and
-              compute efficiency, targeting custom Pallas kernels and ordinary
-              JAX and TorchTPU operations.</li>
+            <li>Studying performance models that predict the runtime of Pallas kernels.</li>
           </ul>
-          <div class="tags"><span class="hw">TPU Architecture</span><span
-              class="sw">Performance Modeling</span><span class="lang">Python</span><span
-              class="lang">Pallas</span><span class="sw">JAX</span><span
-              class="sw">TorchTPU</span><span class="dom">Machine Learning</span></div>
+          <div class="tags"><span class="hw">TPU Architecture</span><span class="sw">Performance Modeling</span><span class="sw">Pallas</span></div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head"><h3>ECE 385 · Digital Systems</h3><span class="when">Sep 2026 to Present</span></div>
+          <p class="sub">Teaching Assistant · University of Illinois Urbana-Champaign</p>
+          <ul>
+            <li>Write quiz questions and evaluate project demonstrations for 36 students working in 18 pairs.</li>
+          </ul>
+          <div class="tags"><span class="hw">Digital Design</span><span class="dom">Teaching</span></div>
         </div>
 
         <div class="entry">
@@ -339,19 +316,10 @@
               class="when">May 2026 to Aug 2026</span></div>
           <p class="sub">Silicon R&amp;D Intern · Nashua, NH</p>
           <ul>
-            <li>Architected and prototyped an RTL digital calibration subsystem
-              for a next-generation high-precision IC, demonstrating an <span
-                class="highlight">83% reduction</span> in worst-case phase error
-              across modeled operating variation.</li>
-            <li>Developed a cycle-level behavioral reference model and an
-              automated UVM/UVMF verification environment to validate functional
-              correctness and performance in simulation.</li>
+            <li>Migrated a legacy verification environment to UVM and built a UVMF tool that generates testbench infrastructure from a SystemVerilog module. Engineers can then focus on writing tests.</li>
+            <li>Evaluated fractional spur cancellation in phase-locked loops with SystemVerilog testbenches and behavioral simulations in MATLAB and Python.</li>
           </ul>
-          <div class="tags"><span class="hw">Hardware-Algorithm
-              Co-design</span><span class="hw">Timing</span><span
-              class="hw">Modeling</span><span class="hw">UVM</span><span
-              class="lang">SystemVerilog</span><span class="lang">Python</span><span
-              class="dom">Precision Timing</span></div>
+          <div class="tags"><span class="hw">Design Verification</span><span class="hw">UVM / UVMF</span><span class="lang">SystemVerilog</span><span class="lang">MATLAB</span><span class="lang">Python</span></div>
         </div>
 
         <div class="entry">
@@ -359,16 +327,10 @@
               May 2026</span></div>
           <p class="sub">SoC Intern · Urbana, IL</p>
           <ul>
-            <li>Brought up the System Control Processor (SCP) on RAP1 silicon
-              for the Rivian Safety Island.</li>
-            <li>Ported and optimized Zephyr RTOS to the SoC, developed device
-              drivers, and verified successful boot.</li>
-            <li>Automated the provisioning bootflow (OSPI, UFS, firmware images,
-              Linux) and built the accompanying CI/CD pipeline.</li>
+            <li>Ported Zephyr RTOS to the RAP1 System Control Processor and verified boot on physical silicon. Debugged timer initialization and interrupt handling with GDB.</li>
+            <li>Automated firmware and Linux image provisioning across OSPI and UFS and built the supporting CI/CD pipeline.</li>
           </ul>
-          <div class="tags"><span class="lang">SystemVerilog</span><span
-              class="lang">C</span><span class="hw">ARM</span><span
-              class="sw">Zephyr</span><span class="dom">Automotive Systems</span></div>
+          <div class="tags"><span class="hw">Arm</span><span class="lang">C</span><span class="sw">Zephyr RTOS</span><span class="sw">GDB</span><span class="sw">CI/CD</span></div>
         </div>
 
         <div class="entry">
@@ -377,18 +339,7 @@
           <p class="sub">Research Assistant · Advisor: Nam Sung Kim · Mentor:
             Jaeyoung Kang</p>
           <ul>
-            <li><strong>Senior thesis (vector database acceleration):</strong>
-              designed a pipelined ZFP floating-point decompression engine in
-              SystemVerilog on an Intel Agilex 7 CXL FPGA to accelerate
-              billion-scale vector search, achieving an <span
-                class="highlight">8.2× decompression cycle-count speedup</span>
-              over a CPU baseline.</li>
-            <li>Integrated the decoder as a CXL Type 2 device: CXL.cache to
-              coherently fetch compressed blocks from host DRAM, CXL.mem to
-              expose decompressed output in device-attached memory, and CXL.io
-              for control.</li>
-            <li>Profiled the CPU decompression bottleneck, identifying bit-plane
-              decoding as inherently sequential and SIMD-resistant.</li>
+            <li>For my senior thesis, I designed a pipelined ZFP decompressor in SystemVerilog to accelerate vector search. Our team built the accelerator on an Intel Agilex 7 FPGA within an existing CXL platform.</li>
           </ul>
           <div class="tags"><span class="hw">CXL</span><span
               class="hw">FPGA</span><span class="dom">Decompression</span><span
@@ -417,10 +368,7 @@
           <p class="sub">Research Assistant · Advisor: Wen-mei Hwu · Mentor: Kun
             Wu</p>
           <ul>
-            <li>Optimized sparse matrix multiplication (SpGEMM) for graph
-              neural networks using CUDA, achieving up to
-              <span class="highlight">200× speedup</span> over naive CPU
-              implementations.</li>
+            <li>Studied how sparse matrix formats affect CUDA kernels for sparse matrix multiplication in graph neural networks.</li>
           </ul>
           <div class="tags"><span class="hw">GPU Architecture</span><span
               class="lang">CUDA</span><span class="lang">C++</span><span
@@ -433,20 +381,24 @@
         <h2>Projects</h2>
 
         <div class="entry">
+          <div class="entry-head"><h3>SOPERR: Out-of-Order RISC-V
+              Processor</h3><span class="when">Apr 2025</span></div>
+          <ul>
+            <li>Implemented front-end RTL in SystemVerilog on a three-person team building a two-way superscalar RISC-V processor.</li>
+            <li>Our design used gshare branch prediction, register renaming, Tomasulo scheduling, a reorder buffer and separate load and store queues.</li>
+            <li>Our team placed in the <strong>top 10 of 40 teams</strong> in the 2025 Optiver Computer Organization &amp; Design Competition.</li>
+          </ul>
+          <div class="tags"><span class="hw">RTL</span><span
+              class="lang">SystemVerilog</span><span class="hw">RISC-V</span><span
+              class="hw">Microarchitecture</span></div>
+        </div>
+
+        <div class="entry">
           <div class="entry-head"><h3>Systolic Accelerator for Genomic
               Profile-HMM Search</h3><span class="when">May 2026</span></div>
           <ul>
-            <li>Designed a profile-stationary systolic array for the HMMER3
-              Plan7 Viterbi filter on a Xilinx Artix-7.</li>
-            <li>Introduced multi-pass profile folding with a cross-pass
-              carry-row buffer that preserves the recurrence's inter-pass
-              dependency, supporting profiles longer than the physical
-              array.</li>
-            <li>Matched a floating-point reference within fixed-point precision
-              limits on 98% of 49,395 profile-sequence pairs; projected a <span
-                class="highlight">4.2× end-to-end
-                speedup</span> when composed with the HAVAC SSV
-              accelerator.</li>
+            <li>Co-designed a multi-pass algorithm for a systolic array on a Xilinx Artix-7 FPGA. A carry-row buffer preserves state between passes so the hardware can process profiles longer than the array.</li>
+            <li>Our team compared the fixed-point implementation with a floating-point reference on 49,395 profile–sequence pairs.</li>
           </ul>
           <div class="tags"><span class="hw">Systolic Arrays</span><span
               class="hw">FPGA</span><span
@@ -458,55 +410,27 @@
           <div class="entry-head"><h3>sNap-HLS: Post-Quantum Cryptography
               Accelerator</h3><span class="when">Dec 2025</span></div>
           <ul>
-            <li>Developed a "Zero-DSP" Number Theoretic Transform (NTT)
-              accelerator for CRYSTALS-Kyber (ML-KEM) using Distributed
-              Arithmetic to address the "DSP wall" in edge devices.</li>
-            <li>Reduced logic utilization by up to <span
-                class="highlight">2×</span> against comparable designs on a
-              Zynq-7000 FPGA at 200 MHz.</li>
+            <li>Co-designed an FPGA accelerator using high-level synthesis and distributed arithmetic to avoid dedicated DSP blocks on a Zynq-7000.</li>
           </ul>
           <div class="tags"><span class="hw">HLS</span><span
               class="dom">Cryptography</span><span class="hw">FPGA</span><span
               class="lang">C</span></div>
-        </div>
-
-        <div class="entry">
-          <div class="entry-head"><h3>SOPERR: Out-of-Order RISC-V
-              Processor</h3><span class="when">Apr 2025</span></div>
-          <ul>
-            <li>Designed a 2-way superscalar processor using Tomasulo's
-              algorithm with a two-level gshare branch predictor for speculative
-              fetch.</li>
-            <li>Implemented a Register Alias Table, Reorder Buffer, and split
-              Load/Store Queues for out-of-order execution, memory
-              disambiguation, and precise exceptions.</li>
-            <li><span class="highlight">Top 10 of 40 teams</span> in the Optiver
-              Computer Organization &amp; Design Competition 2025.</li>
-          </ul>
-          <div class="tags"><span class="hw">RTL</span><span
-              class="lang">SystemVerilog</span><span class="hw">RISC-V</span><span
-              class="hw">Microarchitecture</span></div>
         </div>
       </section>
 
       <section id="skills" class="skills">
         <h2>Skills</h2>
         <dl>
-          <dt>Architecture &amp; Modeling</dt>
-          <dd>Performance modeling, behavioral modeling, systolic arrays,
-            out-of-order / superscalar microarchitecture</dd>
-          <dt>Hardware Design &amp; Verification</dt>
-          <dd>RTL design, design verification, FPGA and SoC design, UVM,
-            logic synthesis, static timing analysis</dd>
-          <dt>Languages</dt>
-          <dd>SystemVerilog, C, C++, Python, CUDA, RISC-V and ARM assembly</dd>
-          <dt>ML Compiler</dt>
-          <dd>JAX / Pallas, StableHLO, Mosaic, MLIR, OpenXLA / XLA</dd>
-          <dt>Tools &amp; Profiling</dt>
-          <dd>VCS, Verdi, Vivado, Vitis, Quartus, ModelSim / QuestaSim,
-            XProf, Git, Linux</dd>
-          <dt>Protocols</dt>
-          <dd>CXL, AXI, SPI, UART</dd>
+          <dt>Architecture</dt>
+          <dd>Out-of-order execution, RISC-V, FPGA acceleration, systolic arrays, behavioral simulation</dd>
+          <dt>Design &amp; verification</dt>
+          <dd>SystemVerilog, RTL design, UVM/UVMF, assertions, AXI, ready/valid interfaces</dd>
+          <dt>Programming</dt>
+          <dd>C, C++, Python, MATLAB, RISC-V assembly</dd>
+          <dt>Systems</dt>
+          <dd>SoC bring-up, Zephyr RTOS, Linux, GDB, Git, CI/CD</dd>
+          <dt>Current study</dt>
+          <dd>Compiler IR analysis and Pallas lowering</dd>
         </dl>
       </section>
 
